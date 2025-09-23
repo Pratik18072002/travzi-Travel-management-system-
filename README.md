@@ -1,4 +1,3 @@
-# travzi-Travel-management-system-
 # Welcome to your Lovable project
 
 ## Project info
